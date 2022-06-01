@@ -144,18 +144,16 @@ Novas Features implementadas no projeto anterior: [BNF Testes Unitarios](https:/
 
 ### BNF atualizada
 
-```
-[ExpBinaria](https://github.com/barbosamaatheus/PLP/blob/master/Expressoes2/src/le2/plp/expressions2/expression/ExpBinaria.java) ::= Expressao "+" Expressao
+[ExpBinaria](https://github.com/barbosamaatheus/PLP/blob/master/Expressoes2/src/le2/plp/expressions2/expression/ExpBinaria.java) ::= [Expressao](https://github.com/barbosamaatheus/PLP/blob/master/Expressoes2/src/le2/plp/expressions2/expression/Expressao.java) "+" [Expressao](https://github.com/barbosamaatheus/PLP/blob/master/Expressoes2/src/le2/plp/expressions2/expression/Expressao.java)
 
-    | Expressao "<" Expressao
+[Expressao](https://github.com/barbosamaatheus/PLP/blob/master/Imperativa2/src/li2/plp/expressions2/expression/Expressao.java) "[<](https://github.com/barbosamaatheus/PLP/blob/master/Imperativa2/src/li2/plp/expressions2/expression/ExpMenorQue.java)" [Expressao](https://github.com/barbosamaatheus/PLP/blob/master/Imperativa2/src/li2/plp/expressions2/expression/Expressao.java)
 
-    | Expressao ">" Expressao
+[Expressao](https://github.com/barbosamaatheus/PLP/blob/master/Imperativa2/src/li2/plp/expressions2/expression/Expressao.java) "[>](https://github.com/barbosamaatheus/PLP/blob/master/Imperativa2/src/li2/plp/expressions2/expression/ExpMaiorQue.java)" [Expressao](https://github.com/barbosamaatheus/PLP/blob/master/Imperativa2/src/li2/plp/expressions2/expression/Expressao.java)
 
-    | Expressao "<=" Expressao
+[Expressao](https://github.com/barbosamaatheus/PLP/blob/master/Imperativa2/src/li2/plp/expressions2/expression/Expressao.java) "[<=](https://github.com/barbosamaatheus/PLP/blob/master/Imperativa2/src/li2/plp/expressions2/expression/ExpMenorIgualQue.java)" [Expressao](https://github.com/barbosamaatheus/PLP/blob/master/Imperativa2/src/li2/plp/expressions2/expression/Expressao.java)
 
-    | Expressao "=>" Expressao
+[Expressao](https://github.com/barbosamaatheus/PLP/blob/master/Imperativa2/src/li2/plp/expressions2/expression/Expressao.java) "[>=](https://github.com/barbosamaatheus/PLP/blob/master/Imperativa2/src/li2/plp/expressions2/expression/ExpMaiorIgualQue.java)" [Expressao](https://github.com/barbosamaatheus/PLP/blob/master/Imperativa2/src/li2/plp/expressions2/expression/Expressao.java)
 
-```
 
 ### Palavras chaves LI2:
 ```
