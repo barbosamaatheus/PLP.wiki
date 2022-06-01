@@ -145,7 +145,7 @@ Novas Features implementadas no projeto anterior: [BNF Testes Unitarios](https:/
 ### BNF atualizada
 
 ```
-ExpBinaria ::= Expressao "+" Expressao
+[ExpBinaria](https://github.com/barbosamaatheus/PLP/blob/master/Expressoes2/src/le2/plp/expressions2/expression/ExpBinaria.java) ::= Expressao "+" Expressao
 
     | Expressao "<" Expressao
 
